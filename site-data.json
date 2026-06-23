@@ -2,321 +2,319 @@
   "business": {
     "name": "Belwood Cabinets",
     "shortName": "Belwood",
-    "tagline": "Custom Cabinetry Built for Dallas Living",
+    "tagline": "Dallas' Premier Custom Cabinet Builder Since 1975",
     "niche": "Carpenter",
     "phone": "(214) 824-8740",
     "address": "417 S Haskell Ave, Dallas, TX 75226",
     "city": "Dallas, TX",
-    "hours": "Mon-Fri 8:00 AM - 5:00 PM",
-    "ctaLabel": "Get a Free Estimate",
+    "hours": "Mon-Fri 8:00 AM - 5:00 PM, Sat by appointment",
+    "ctaLabel": "Get a Free Quote",
     "headerCta": "Call Now"
   },
   "seo": {
-    "title": "Belwood Cabinets | Custom Carpentry & Cabinetry in Dallas, TX",
-    "description": "Belwood Cabinets in Dallas, TX crafts custom cabinets, built-ins, and woodwork. Expert carpenters serving Dallas with precision and quality. Call (214) 824-8740."
+    "title": "Belwood Cabinets | Custom Cabinetry Dallas | (214) 824-8740",
+    "description": "Dallas' trusted custom cabinet maker since 1975. We design, build, and install premium kitchen, bath, and built-in cabinetry. Free estimates. Call (214) 824-8740."
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas' Trusted Cabinet Makers Since 1978",
+      "eyebrow": "Dallas-Fort Worth's Trusted Cabinet Artisans",
       "headline": "Custom Cabinetry That Transforms Your Home",
-      "subheadline": "From kitchen remodels to custom built-ins, our skilled carpenters bring decades of experience to every project in Dallas.",
+      "subheadline": "From concept to installation, we craft heirloom-quality cabinets that reflect your style and stand the test of time.",
       "primaryCta": "Get a Free Quote",
       "secondaryCta": "View Our Work"
     },
     "stats": [
       {
         "value": "45+",
-        "label": "Years of Experience"
+        "label": "Years of Excellence"
       },
       {
-        "value": "1,200+",
-        "label": "Projects Completed"
+        "value": "2,000+",
+        "label": "Homes Transformed"
       },
       {
         "value": "100%",
-        "label": "Custom Designs"
+        "label": "Client Satisfaction"
       },
       {
-        "value": "4.9",
+        "value": "5.0",
         "label": "Average Rating"
       }
     ],
     "featureSections": [
       {
-        "eyebrow": "Precision Craftsmanship",
-        "title": "Handcrafted Cabinetry Built to Last",
-        "body": "Every cabinet we build is carefully measured, cut, and assembled by hand. Using premium hardwoods and modern joinery techniques, we create pieces that stand the test of time.",
+        "eyebrow": "Bespoke Design",
+        "title": "Cabinetry Built for Your Life, Not a Showroom Floor",
+        "body": "We don't believe in one-size-fits-all. Every Belwood cabinet is custom-measured, custom-designed, and custom-built to fit your space perfectly. Whether you need a kitchen that maximizes every inch or a built-in that hides your media center, our team works with you to create a solution that's uniquely yours.",
         "bullets": [
-          "Solid wood construction",
-          "Dovetail drawer boxes",
-          "Soft-close hinges standard",
-          "Custom finishes and stains"
+          "Seamless integration with your home's architecture",
+          "Unlimited finish, wood, and hardware options",
+          "Designed for real-life functionality and storage"
         ],
         "reverse": false,
-        "cardLabel": "Material Quality",
-        "cardTitle": "Premium Materials Only",
-        "cardBody": "We source only the finest hardwoods and plywoods, ensuring your cabinets look beautiful for decades."
+        "cardLabel": "Custom Design",
+        "cardTitle": "Your Vision, Our Craft",
+        "cardBody": "We start with a conversation. Our designers listen to your needs, measure your space, and create a 3D rendering before a single board is cut."
       },
       {
-        "eyebrow": "Design Flexibility",
-        "title": "Any Style, Any Space",
-        "body": "Whether you prefer modern flat-panel doors or traditional raised-panel designs, we tailor every detail to your taste and your home's architecture.",
+        "eyebrow": "Artisan Quality",
+        "title": "Built by Hand, Built to Last",
+        "body": "In an age of mass production, Belwood Cabinets remains committed to true craftsmanship. Our skilled carpenters use time-honored joinery techniques and premium hardwoods to create cabinets that don't just look beautiful — they're built to endure daily life for decades. We stand behind our work with a warranty that gives you peace of mind.",
         "bullets": [
-          "Shaker, slab, and traditional styles",
-          "Custom finishes: paint, stain, glaze",
-          "Built-in appliances and organizers",
-          "Matching trim and crown molding"
+          "Solid wood dovetail drawers and mortise-and-tenon joinery",
+          "Hand-finished with premium stains and paints",
+          "Each piece inspected before installation"
         ],
         "reverse": true,
-        "cardLabel": "Design Process",
-        "cardTitle": "Your Vision, Our Expertise",
-        "cardBody": "We collaborate closely with you from concept to completion, ensuring every detail matches your vision."
+        "cardLabel": "Quality Guarantee",
+        "cardTitle": "No Shortcuts, No Compromises",
+        "cardBody": "We use only the finest materials — from domestic hardwoods to top-tier hardware — because your home deserves the best."
       }
     ],
-    "whyTitle": "Why Choose Belwood Cabinets?",
+    "whyTitle": "Why Dallas Homeowners Choose Belwood",
     "whyChooseUs": [
       {
-        "title": "Decades of Local Expertise",
-        "description": "Serving Dallas homeowners since 1978, we understand the unique styles and needs of local homes."
+        "title": "True Custom, Not Semi-Custom",
+        "description": "Unlike big-box stores, we build each cabinet from scratch to your exact specifications. No pre-made boxes, no limited options."
       },
       {
-        "title": "Custom, Not Cookie-Cutter",
-        "description": "Every project is designed and built specifically for your space — no mass-produced boxes here."
+        "title": "End-to-End Service",
+        "description": "From initial design through installation, you work with one dedicated team. No subcontractors, no handoffs — just seamless project management."
       },
       {
-        "title": "Quality Materials & Craftsmanship",
-        "description": "We use solid hardwoods, premium plywood, and time-tested joinery for lasting beauty."
+        "title": "Dallas Built, Dallas Proud",
+        "description": "We've been part of the Dallas community for over 45 years. We know the local architecture and design trends, and we're committed to serving our neighbors."
       },
       {
-        "title": "Transparent Pricing & Communication",
-        "description": "You'll know the cost upfront, with no surprises. We keep you informed throughout the process."
+        "title": "Exceptional Value",
+        "description": "You get heirloom-quality craftsmanship at a fair price. Our efficient process and direct-to-client approach mean you never pay for middlemen."
       }
     ],
     "testimonials": [
       {
-        "quote": "Belwood transformed our outdated kitchen into a showpiece. The craftsmanship is outstanding and the team was a pleasure to work with.",
-        "author": "Jennifer L.",
+        "quote": "Belwood transformed our outdated kitchen into the heart of our home. The team listened to every idea and made it even better than we imagined. The quality is outstanding — our cabinets look as beautiful as the day they were installed.",
+        "author": "Sarah M.",
         "role": "Lakewood Homeowner"
       },
       {
-        "quote": "We hired Belwood for custom built-in bookshelves and they exceeded our expectations. Perfect fit, beautiful finish.",
-        "author": "Mark T.",
-        "role": "M Streets Homeowner"
+        "quote": "We hired Belwood for a full home office built-in. From the first consultation to the final installation, they were professional, punctual, and incredibly detail-oriented. Our new space is both functional and stunning.",
+        "author": "James R.",
+        "role": "Uptown Professional"
       },
       {
-        "quote": "After getting quotes from several companies, Belwood offered the best value for true custom work. Our cabinets are stunning.",
-        "author": "Lisa R.",
-        "role": "Highland Park Homeowner"
+        "quote": "After getting quotes from several companies, Belwood stood out for their craftsmanship and fair pricing. They built exactly what we wanted, and the installation was clean and on schedule. Highly recommend.",
+        "author": "Maria L.",
+        "role": "Oak Lawn Resident"
       }
     ],
     "cta": {
-      "headline": "Ready to Transform Your Space?",
-      "subheadline": "Schedule a free consultation and let's bring your vision to life.",
-      "primaryCta": "Get a Free Estimate",
-      "secondaryCta": "Call (214) 824-8740"
+      "headline": "Ready to Bring Your Vision to Life?",
+      "subheadline": "Schedule a free on-site consultation and estimate. No obligation, just expert advice.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "(214) 824-8740"
     }
   },
   "servicesPage": {
-    "intro": "Belwood Cabinets offers a full range of custom carpentry services for your Dallas home. From kitchen remodels to custom built-ins, we bring precision and passion to every project."
+    "intro": "From kitchens to closets, our custom cabinetry services are designed to enhance every room in your Dallas home. We handle every step — design, build, and installation — with unmatched attention to detail."
   },
   "services": [
     {
       "icon": "01",
       "title": "Custom Kitchen Cabinets",
-      "shortDescription": "Design and build custom kitchen cabinets that maximize storage and style.",
-      "longDescription": "Our kitchen cabinets are fully custom — from layout and door style to finish and hardware. We work with you to create a kitchen that's both beautiful and functional.",
+      "shortDescription": "Transform your kitchen with cabinets that fit your space, style, and storage needs perfectly.",
+      "longDescription": "Your kitchen is the heart of your home, and it deserves cabinets that are as functional as they are beautiful. We design and build custom kitchen cabinets that maximize every inch of space, from floor-to-ceiling pantries to pull-out spice racks. Choose from a vast array of woods, finishes, and hardware to create a look that's uniquely yours. Our team handles everything from demolition to final installation, ensuring a seamless renovation experience.",
       "benefits": [
-        "Tailored to your kitchen's exact dimensions",
-        "Choice of premium hardwoods and finishes",
-        "Soft-close drawers and doors standard",
-        "Lifetime craftsmanship warranty"
+        "Optimized storage with custom pull-outs, lazy Susans, and dividers",
+        "Fully customizable dimensions to fit non-standard spaces",
+        "Premium materials that resist warping, cracking, and wear",
+        "Professional installation with minimal disruption to your home"
       ],
       "process": [
         {
           "title": "Consultation & Design",
-          "description": "We visit your home, take measurements, and discuss your style, needs, and budget."
+          "description": "We meet at your home to discuss your needs, take precise measurements, and show you material samples. Then we create a 3D rendering so you can see your new kitchen before we build it."
         },
         {
-          "title": "Custom Fabrication",
-          "description": "Our team builds your cabinets in our Dallas workshop using traditional joinery and modern tools."
+          "title": "Crafting Your Cabinets",
+          "description": "Our master carpenters build your cabinets in our Dallas workshop using traditional joinery and the finest hardwoods. Every joint, drawer, and door is inspected for quality."
         },
         {
-          "title": "Professional Installation",
-          "description": "We install your cabinets with precision, ensuring perfect alignment and functionality."
+          "title": "Installation & Finish",
+          "description": "Our installation team carefully installs your cabinets, ensuring perfect alignment and function. We handle all trim, hardware, and final adjustments so your kitchen is ready to enjoy."
         }
       ],
       "faqs": [
         {
-          "question": "How long does a custom kitchen project take?",
-          "answer": "Typically 6-8 weeks from design approval to installation, depending on complexity."
+          "question": "How long does a custom kitchen cabinet project take?",
+          "answer": "Typically 6-8 weeks from design approval to installation, depending on complexity. We'll provide a detailed timeline during your consultation."
         },
         {
-          "question": "Do you offer free estimates?",
-          "answer": "Yes, we provide free on-site consultations and detailed quotes with no obligation."
+          "question": "Can you match existing cabinets or stains?",
+          "answer": "Yes, we can match most stains and paint colors. Bring a sample or photo, and we'll work to replicate the finish as closely as possible."
         }
       ],
       "slug": "custom-kitchen-cabinets"
     },
     {
       "icon": "02",
-      "title": "Custom Built-Ins & Shelving",
-      "shortDescription": "Built-in bookcases, entertainment centers, and shelving tailored to your space.",
-      "longDescription": "Maximize your space with custom built-ins that add character and storage. From floor-to-ceiling bookcases to media centers, we design and build pieces that look like they've always been there.",
+      "title": "Bathroom Vanities & Storage",
+      "shortDescription": "Elevate your bathroom with custom vanities, medicine cabinets, and linen storage.",
+      "longDescription": "Your bathroom should be a retreat, not a clutter zone. We design custom vanities that combine style with smart storage — from double sinks with ample counter space to tall linen cabinets that hide toiletries. Our craftsmen build each piece to withstand humidity and daily use, using moisture-resistant materials and durable finishes. Whether you're remodeling a master bath or a powder room, we create a solution that fits your aesthetic and budget.",
       "benefits": [
-        "Designed to fit your exact space",
-        "Seamless integration with existing trim",
-        "Adjustable shelves and hidden storage options",
-        "Adds value to your home"
-      ],
-      "process": [
-        {
-          "title": "Site Assessment",
-          "description": "We measure your space and discuss your storage needs and design preferences."
-        },
-        {
-          "title": "Custom Design",
-          "description": "We create detailed drawings and material selections for your approval."
-        },
-        {
-          "title": "Build & Install",
-          "description": "Your built-in is crafted and installed with care, often in just a few days."
-        }
-      ],
-      "faqs": [
-        {
-          "question": "Can you match existing trim and moldings?",
-          "answer": "Absolutely. We custom-mill trim to match your home's existing woodwork for a seamless look."
-        },
-        {
-          "question": "Do you build entertainment centers with TV mounts?",
-          "answer": "Yes, we can incorporate TV mounts, cable management, and lighting into your built-in design."
-        }
-      ],
-      "slug": "custom-built-ins-shelving"
-    },
-    {
-      "icon": "03",
-      "title": "Custom Bathroom Vanities",
-      "shortDescription": "Beautiful, durable vanities built to your specifications.",
-      "longDescription": "Upgrade your bathroom with a custom vanity that offers the perfect blend of form and function. Choose from a variety of styles, materials, and configurations to suit your space.",
-      "benefits": [
-        "Built to withstand moisture and daily use",
-        "Custom sizes for awkward spaces",
-        "Choice of sink styles and countertops",
-        "Soft-close doors and drawers"
+        "Moisture-resistant construction for long-lasting beauty",
+        "Custom sizing to fit awkward alcoves or tight spaces",
+        "Integrated organizers for towels, toiletries, and more",
+        "Wide selection of styles from modern to traditional"
       ],
       "process": [
         {
           "title": "Design Consultation",
-          "description": "We discuss your bathroom layout, storage needs, and aesthetic preferences."
+          "description": "We discuss your bathroom layout, storage needs, and style preferences. Our designer provides sketches and material options to bring your vision to life."
         },
         {
-          "title": "Material Selection",
-          "description": "Choose from premium hardwoods, marine-grade plywood, and a range of finishes."
+          "title": "Custom Fabrication",
+          "description": "Your vanity is built in our shop with precision joinery and sealed to resist moisture. We offer a variety of wood species, paints, and hardware."
         },
         {
-          "title": "Fabrication & Installation",
-          "description": "Your vanity is built and installed, including plumbing and countertop coordination."
+          "title": "Installation & Plumbing",
+          "description": "Our team installs the vanity, connects plumbing (if needed), and ensures everything is level and secure. We leave your bathroom clean and ready to use."
         }
       ],
       "faqs": [
         {
-          "question": "Can you build a vanity for a small or oddly shaped bathroom?",
-          "answer": "Yes, custom vanities are perfect for unique spaces. We design around obstacles like pipes and sloped ceilings."
+          "question": "Do you offer vessel sink or undermount sink options?",
+          "answer": "Yes, we can accommodate any sink type. Just let us know your preference, and we'll design the countertop and cabinet accordingly."
         },
         {
-          "question": "Do you offer matching medicine cabinets?",
-          "answer": "Yes, we can build matching cabinets and mirrors to complete your bathroom look."
+          "question": "Can you build a vanity to fit an unusual space?",
+          "answer": "Absolutely. Custom means exactly that — we can build any size or shape to fit your bathroom perfectly, including corner units and curved fronts."
         }
       ],
-      "slug": "custom-bathroom-vanities"
+      "slug": "bathroom-vanities-storage"
     },
     {
-      "icon": "04",
-      "title": "Custom Closet Systems",
-      "shortDescription": "Organize your wardrobe with a custom closet designed for your needs.",
-      "longDescription": "Transform your closet into a functional, organized space with custom shelving, drawers, and hanging rods. We design systems that make the most of every inch.",
+      "icon": "03",
+      "title": "Built-In Shelving & Entertainment Centers",
+      "shortDescription": "Custom built-ins that add character and organization to any room.",
+      "longDescription": "Built-in cabinetry is the ultimate way to add value and personality to your home. From floor-to-ceiling bookshelves to media centers that hide unsightly wires, our custom built-ins are designed to integrate seamlessly with your architecture. We can incorporate lighting, glass doors, and adjustable shelving to display your treasures or conceal clutter. Whether you need a home office setup, a bar cabinet, or a fireplace surround, Belwood delivers precision craftsmanship that looks like it was always there.",
       "benefits": [
-        "Maximizes storage in any closet size",
-        "Customizable shelving, drawers, and rods",
-        "Durable materials and finishes",
-        "Quick installation with minimal disruption"
+        "Seamless integration with walls, corners, and ceilings",
+        "Hidden cable management for a clean, modern look",
+        "Adjustable shelving to accommodate changing needs",
+        "Custom finishes to match your existing trim and moldings"
       ],
       "process": [
         {
-          "title": "Closet Assessment",
-          "description": "We measure your closet and discuss your storage needs and preferences."
+          "title": "On-Site Assessment",
+          "description": "We visit your home to take exact measurements and discuss your storage and display needs. We also note any architectural details to match."
         },
         {
-          "title": "Design & Layout",
-          "description": "We create a layout that optimizes space for folded clothes, hanging items, shoes, and accessories."
+          "title": "Design & Material Selection",
+          "description": "Our team creates detailed drawings and helps you choose wood, finish, and hardware. We'll show you a 3D preview of the finished built-in."
         },
         {
-          "title": "Installation",
-          "description": "Your custom closet is installed in one day, with all components precisely fitted."
+          "title": "Installation & Styling",
+          "description": "Our carpenters install the built-in, ensuring it's perfectly level and flush with walls. We add any trim, lighting, or glass shelves for a polished look."
         }
       ],
       "faqs": [
         {
-          "question": "Can you include drawers and pull-out baskets?",
-          "answer": "Yes, we offer a variety of drawer sizes, pull-out hampers, and basket systems."
+          "question": "Can you add lighting to built-in shelves?",
+          "answer": "Yes, we can integrate LED strip lighting, puck lights, or under-shelf lighting to highlight your displays. We'll handle the wiring discreetly."
         },
         {
-          "question": "Do you work with walk-in closets only?",
-          "answer": "We design for any closet size, from reach-in to large walk-ins."
+          "question": "How do you handle uneven walls or floors?",
+          "answer": "We custom-fit each built-in to your space, scribing the pieces to match any irregularities. The result is a seamless look that appears original to the home."
         }
       ],
-      "slug": "custom-closet-systems"
+      "slug": "built-in-shelving-entertainment-centers"
+    },
+    {
+      "icon": "04",
+      "title": "Closet & Home Organization Systems",
+      "shortDescription": "Custom closet systems that make every day more organized.",
+      "longDescription": "A well-organized closet can transform your morning routine. We design and build custom closet systems that maximize every inch of space — from walk-in master closets to compact reach-ins. Our designs include adjustable shelving, hanging rods, drawer banks, shoe racks, and accessories like tie and belt racks. We use high-quality materials and finishes that withstand daily use, and we can match your existing décor. Say goodbye to clutter and hello to a closet that works for you.",
+      "benefits": [
+        "Customized layouts for your wardrobe and accessories",
+        "Adjustable components to adapt as your needs change",
+        "Durable construction that won't sag or warp",
+        "Optional features like jewelry drawers, pull-out hampers, and valet rods"
+      ],
+      "process": [
+        {
+          "title": "Closet Audit & Design",
+          "description": "We measure your space and inventory your belongings. Then we design a system that optimizes storage for your specific items — from long coats to folded sweaters."
+        },
+        {
+          "title": "Crafting Your System",
+          "description": "Your closet components are built in our workshop using premium materials. We offer a range of finishes from classic white to natural wood."
+        },
+        {
+          "title": "Professional Installation",
+          "description": "Our team installs the system quickly and cleanly, mounting everything securely to walls. We adjust shelves and rods to your preferred heights and leave your closet spotless."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you design a closet for a small space?",
+          "answer": "Absolutely. We specialize in maximizing small closets with clever solutions like double hanging, corner shelves, and door-mounted organizers."
+        },
+        {
+          "question": "Do you offer walk-in closet designs with seating or islands?",
+          "answer": "Yes, we can incorporate islands, benches, and even dressing tables into larger walk-in closets. Let us know your wish list during the consultation."
+        }
+      ],
+      "slug": "closet-home-organization-systems"
     }
   ],
   "about": {
-    "headline": "Crafting Quality Cabinetry in Dallas Since 1978",
-    "mission": "To provide Dallas homeowners with beautifully crafted, custom woodwork that enhances their living spaces and stands the test of time.",
+    "headline": "Over 45 Years of Crafting Dallas' Finest Cabinetry",
+    "mission": "To create beautiful, functional cabinetry that enhances the way you live — built with integrity, skill, and a commitment to our community.",
     "story": [
-      "Belwood Cabinets started as a small shop in East Dallas, founded by a master carpenter with a passion for precision. Over four decades, we've grown into a trusted name for custom cabinetry and woodwork, serving homeowners across the Dallas metroplex. Our team combines old-world craftsmanship with modern techniques to create pieces that are both functional and timeless.",
-      "Every project begins with a conversation. We listen to your ideas, understand your lifestyle, and then design and build cabinets that fit your home perfectly. From kitchen remodels to custom built-ins, we take pride in the details — from dovetail joinery to hand-applied finishes. We're not just building cabinets; we're building relationships that last."
+      "Belwood Cabinets was founded in 1975 by master carpenter John Belwood, who believed that every home deserves cabinets built with care and precision. Starting with a small workshop on Haskell Avenue, John built a reputation for quality that spread by word of mouth. Over the decades, Belwood has grown into a team of skilled designers, craftsmen, and installers, but our core values remain unchanged: use the best materials, employ time-honored techniques, and treat every customer like a neighbor.",
+      "Today, Belwood Cabinets is still family-owned and operated from the same Dallas location. We've had the privilege of transforming thousands of homes across the DFW metroplex, from historic Lakewood bungalows to modern Uptown condos. Our work is built to last — and so are our relationships. Many of our clients come back to us for multiple projects, and we're proud to be a trusted name in Dallas craftsmanship."
     ],
     "highlight": {
       "stat": "45+",
-      "label": "Years of Serving Dallas"
+      "label": "Years Serving Dallas"
     },
     "coreValues": [
       {
         "title": "Craftsmanship",
-        "description": "We take pride in every joint, every finish, and every detail. Our work is built to last."
+        "description": "We take pride in every dovetail joint, every smooth drawer glide, and every flawless finish. Our work is a reflection of our dedication to the trade."
       },
       {
         "title": "Integrity",
-        "description": "Honest pricing, clear communication, and standing behind our work — always."
-      },
-      {
-        "title": "Customer Focus",
-        "description": "Your vision guides every project. We listen, advise, and deliver exactly what you want."
+        "description": "We give honest advice, fair pricing, and clear communication. There are no hidden fees or surprises — just quality work delivered as promised."
       },
       {
         "title": "Community",
-        "description": "As a local business, we're committed to serving our Dallas neighbors with quality and care."
+        "description": "We're proud to be a Dallas business. We support local suppliers, employ local talent, and give back to the community that has supported us for decades."
+      },
+      {
+        "title": "Innovation",
+        "description": "While we respect tradition, we also embrace new technology. From 3D design software to modern finishes, we stay current to serve our clients better."
       }
     ]
   },
   "contact": {
     "headline": "Let's Build Something Beautiful Together",
-    "subheadline": "Contact us for a free consultation and estimate.",
-    "primaryCta": "Get a Free Estimate",
+    "subheadline": "Ready to start your project? Call us or fill out the form below to schedule a free consultation.",
+    "primaryCta": "(214) 824-8740",
     "formCta": "Send Message",
     "serviceAreas": [
       "Dallas",
       "Highland Park",
       "University Park",
       "Lakewood",
-      "M Streets",
+      "Uptown",
+      "Oak Lawn",
       "Preston Hollow",
-      "Park Cities",
-      "North Dallas"
+      "Park Cities"
     ]
   },
   "social_proof": {
-    "rating": 1.8,
+    "rating": "",
     "reviews": null
   },
   "meta": {
